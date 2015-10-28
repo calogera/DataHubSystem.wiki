@@ -1,4 +1,4 @@
-## How to build the DhuS Project
+## How to build the DHuS Project
 ### Important Recommendation   
 _Maven repository configuration_  
 We suggest to copy the settings.xml file in your maven local repository:  
