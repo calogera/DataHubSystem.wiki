@@ -7,9 +7,10 @@ If you want to work with the source code or libraries of Data Hub System , we re
 * Git
  * For OSX  http://git-scm.com/download/mac
  * For Windows http://git-scm.com/download/win
- * For Linux http://git-scm.com/book/en/v2/Getting-Started-Installing-Git    
+ * For Linux http://git-scm.com/book/en/v2/Getting-Started-Installing-Git       
+
 **Assumptions:**      
-**/data/ :** local filesystem used for application and DB storage   
+**/data/**: local filesystem used for application and DB storage   
 **/data/dhus**-*softwareVersion*: application home directory (any version)   
 **/data/dhus-datahub**: symbolic link to latest application home   
 **/data-archive/**: product archive filesystem   
