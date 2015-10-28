@@ -15,5 +15,26 @@ Defines the port where the application is listening
 `<messaging … >`   
 These settings are used to configure the ability of the application to send email messages to users.     
 The script `/data/dhus-datahub/start.sh `contains the JVM start command.     
-  
-  
+  `java -XX:MaxPermSize=256m -Xms10g -Xmx24g`     
+-XX:MaxPermSize=<nn>  : size of the area where class files are kept.    
+-Xms<nn> : initial memory allocation pool for JVM    
+-Xmx<nn>  : maximum memory allocation pool size for JVM    
+ `-XX:+UseConcMarkSweepGC -XX:+CMSIncrementalMode`    
+ `-DArchive.check=false`      
+`-DArchive.forceReindex=false`      
+DArchive.check=true|false :
+force, at each start, archive check in DB for missing files in the Archive tree, this task can also be scheduled in the cron section of `etc/dhus.xml`   
+-DArchive.forceReindex=true|false
+Force re-indexing of DB by cross checking products in the Archive tree.         
+     `-DArchive.incoming.relocate=false`    
+     `-DArchive.incoming.relocate.path=/path/to/relocation`    
+     `-Duser.timezone=UTC`    
+     `-Dcom.sun.media.jai.disableMediaLib=true`    
+     `-Dsun.zip.disableMemoryMapping=true`    
+     `-cp "etc:lib/*" fr.gael.dhus.DHuS   `     
+[BEWARE: do not touch other options unless you are completely aware of what you are doing, there may be concrete risks of loosing data in the archive tree].   
+Review also the configuration file `etc/log4j2.xml` to setup logging in the proper directory.
+Once you make sure that all parameters are set correctly, allow `start.sh `script to be executable, from dhus user:
+`$ chmod ug+x start.sh`   
+... and we are ready to start DHuS!
+   
