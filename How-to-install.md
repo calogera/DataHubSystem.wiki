@@ -44,7 +44,7 @@ Confirm `[/data/dhus-datahub] `installation directory and let the script install
            `./tomcat/`   
            `./dump/`   
            `./incoming/ `(reconfigured to reside inside /data-archive/)   
-It’s  advisable that directories containing products should reside in the `/data-archive/` dedicated file system.    
+It’s  advisable that directories containing products should reside in the `/data-archive/` dedicated file system.      
 
   
 
