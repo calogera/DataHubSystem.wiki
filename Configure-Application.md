@@ -34,7 +34,7 @@ Force re-indexing of DB by cross checking products in the Archive tree.
      `-cp "etc:lib/*" fr.gael.dhus.DHuS   `     
 [BEWARE: do not touch other options unless you are completely aware of what you are doing, there may be concrete risks of loosing data in the archive tree].   
 Review also the configuration file `etc/log4j2.xml` to setup logging in the proper directory.
-Once you make sure that all parameters are set correctly, allow `start.sh `script to be executable, from dhus user:
+Once you make sure that all parameters are set correctly, allow `start.sh `script to be executable, from dhus user:   
 `$ chmod ug+x start.sh`   
 ... and we are ready to start DHuS!
    
