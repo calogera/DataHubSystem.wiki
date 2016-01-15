@@ -229,7 +229,7 @@ For example they should be ordered by:
 3)	Sensing start;    
 4)	Sensing stop    
 Searching “*”, the results are displayed from the newest to the oldest.     
-### View, download and add a product to the cart     
+_View, download and add a product to the cart_     
 The results of a full-text search are displayed into a paged window. In case of use of the GWT GUI, in the right side of every returned product, a view button ![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/view%20button.jpg), download button ![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/download%20button.jpg)and add to cart button![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/cart%20button.jpg) are available to run these actions on all the search results.
 
 ![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2044.jpg)    
