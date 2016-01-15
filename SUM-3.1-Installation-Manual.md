@@ -52,7 +52,7 @@ rename .xml .xml.orig *.xml
 11.	Start the new DHuS version
 nohup /bin/bash start.sh &> /data/dhus-datahub/logs/logs.txt &
 
-## 3.4	Configure DHuS ##
+##3.4	Configure DHuS   
 DHuS configuration files are contained in the etc folder created after the lunch of the .shar installation package. In the following section we show how to configure each of these configuration files and the start and stop scripts.
 ###3.4.1	Start-up and stop scripts###
 DHuS standard package provides the start/stop/restart scripts necessary to manage application. 
@@ -114,12 +114,12 @@ You can find more information on:
 [http://www.quartz-scheduler.org/documentation/quartz-1.x/tutorials/TutorialLesson06](http://www.quartz-scheduler.org/documentation/quartz-1.x/tutorials/TutorialLesson06 "http://www.quartz-scheduler.org/documentation/quartz-1.x/tutorials/TutorialLesson06") 
   
 The possible settings in the cron section are:    
-`<archiveSynchronization>`: is used to synchronize local archive, defined in system/archive/@path
-`<cleanDatabase>`: is used to clean database, like removing old statistics or old not confirmed users
-`<statistics keepPeriod="<days>"/>`: definition of the time (in days) system is keeping statistics   
-	`<tempUsers keepPeriod="<days>"/>` :  definition of the time (in days) for user to confirm its registration 
-`<dumpDatabase>`: is used to dump database       
-`<cleanDatabaseDump>` : is used to clean database dumps
+`<archiveSynchronization>`: is used to synchronize local archive, defined in system/archive/@path   
+`<cleanDatabase>`: is used to clean database, like removing old statistics or old not confirmed users   
+`<statistics keepPeriod="<days>"/>`: definition of the time (in days) system is keeping statistics      
+	`<tempUsers keepPeriod="<days>"/>` :  definition of the time (in days) for user to confirm its registration    
+`<dumpDatabase>`: is used to dump database         
+`<cleanDatabaseDump>` : is used to clean database dumps  
 `keep`: defines how dumps are stored     
 `<eviction>`: is used to evict products when it is required   
 `<fileScanners>`: is used to execute user saved filescanners   
