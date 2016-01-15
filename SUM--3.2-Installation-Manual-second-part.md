@@ -1,4 +1,4 @@
-copy 3.4.3
+3.4.3
 
 **In Appendix A** we report an example of a sever.xml file
 ####log4j2.xml    
