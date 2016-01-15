@@ -274,7 +274,8 @@ Fig.50 Draw region of interest (GWT GUI)
 
 ![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2051.jpg)    
 Fig.51 Draw region of interest (AJS GUI)   
-- select a region on the globe using a mouse,  and click on the “search button”. In the field ‘request done’ it is visible the query performed in the form of a polygon (with relative latitudes and longitudes) intersection. DHuS retrieves all the products whose footprints intersect the selected polygon and displays their location on the map.    
+- select a region on the globe using a mouse,  and click on the “search button”. In the field ‘request done’ it is visible the query performed in the form of a polygon (with relative latitudes and longitudes) intersection. DHuS retrieves all the products whose footprints intersect the selected polygon and displays their location on the map.  
+   
 ![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2052.jpg)    
 Fig.52 Geographical search (GWT GUI)
 ![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2053.jpg)    
@@ -283,7 +284,7 @@ Fig.53 Geographical search (AJS GUI)
 Please note that the AJS GUI allows having different footprint colours for different satellite and instruments, this can be configured as explained in section 3.7.  
 
 ###7.2.3	Upload Panel 
-*Upload *  
+*Upload*  
 Upload feature is available only to authorized users. DHuS system makes available an incoming space to let user uploading a product. Once uploaded, data is processed to be referenced by DHuS clients. 
 If the user is authorized to upload data, he has access to the upload panel. This panel gathers all the information necessary to perform the upload (at least the path to the product).    
 Assignation of a product to a collection is manually made by the uploader. A product can be out of any collection. In this case, the product is visible to every DHuS users. A user can upload a product only in a collection he has write access (rights) and if it is defined in rules as uploader.   
