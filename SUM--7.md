@@ -242,7 +242,7 @@ In case of use of the AJS GUI, the available buttons to view and download the pr
 •	Zoom to product ![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/zoomajs.jpg)
 •	Select product ![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/selectajs.jpg)      
 
-### DA INSERIRE
+### insert
 ![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2045.jpg)  
 Fig. 45 Product preview (AJS GUI)
 
@@ -254,7 +254,7 @@ Fig 46  View panel (GWT GUI)
 Fig.47 View panel (AJS GUI)   
 
 
-Please note that the View panel of the AJS GUI allows also navigating from one product to the other without going back to the main page. This can be done using the arrows highlighted in fig. 47 - .    
+Please note that the View panel of the AJS GUI allows also navigating from one product to the other without going back to the main page. This can be done using the arrows highlighted in fig. 47       
 ####	Advanced search
 To manage very specific search, it is possible to use the “advanced search” DHuS functionality. This feature allows setting time ranges or values for specific fields. To activate the functionality, click on the buttons highlighted here below.    
 
@@ -320,7 +320,7 @@ Fig. 58 Saved searches (GWT GUI)
 Next to each saved search there are three buttons which allow executing the saved search, activate/deactivate the notification, and deleting the saved search. More specifically, if the notification is active, the user will receive an e-mail containing the result of the saved search with a periodicity which depends on the configuration of the dhus.xml parameter `<searches active>`   
  
 ![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2059.jpg)    
-Fig. 59 fig. 59 - Saved searches (AJS GUI)     
+Fig. 59  Saved searches (AJS GUI)     
 ### 7.3.2	Uploaded products Panel
 The “uploaded products” panel is available just in the GWT GUI. In this panel are visualised all the products uploaded by the user following the procedure in section #### To access it, click on “profile” and then “my uploaded products”.
 ![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2060.jpg)    
