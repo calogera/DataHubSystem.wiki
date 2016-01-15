@@ -79,7 +79,8 @@ These functionalities are detailed in the next sections.
 It’s possible to navigate into the map using buttons “up” , “down”  , “right”  and “left”  sited in the upper left of the map or, using the mouse, click on the map, hold down and drag it.  
 ![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2036%20gwt.jpg)    
 
-Fig. 36 Navigation buttons (GWT GUI)   It is also possible to “zoom in” or “zoom out” in the map using the buttons   and   or using the scroll wheel and to come back to the initial default world image use button     sited between them.
+Fig. 36 Navigation buttons (GWT GUI)     
+ It is also possible to “zoom in” or “zoom out” in the map using the buttons   and   or using the scroll wheel and to come back to the initial default world image use button     sited between them.
 To access the map layers, the User have to click on the layers icon on the upper right of the map    
 
 ![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2037.jpg)      
