@@ -14,9 +14,9 @@ Inside the /data/ directory, all DHuS releases will be installed with the path `
 
 ## 2.1	Hardware requirements ##
 DHuS software is fully written in java and can be considered portable to any hardware platforms supported by JRE (Java Runtime Environment). Nevertheless, the server has been particularly tested on the following systems:
-# TABLE1
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/table%201.jpg) 
+Table 1 Tested configurations   
 At the client side, to connect the DHuS system user interface, following browser were successfully validated:
-
 1.	Windows Internet Explorer 9
 2.	Google Chrome V 26.0.1410.64 m
 3.	Mozilla Firefox V 20.0.1
@@ -25,7 +25,10 @@ At the client side, to connect the DHuS system user interface, following browser
 DHuS GUI is based on an HTTP interface. By default the interface is reachable on 80 or 443 port (respectively HTTP and HTTPS protocols) that must be opened for input requests. If an alternate configuration is set, the firewall must be configured accordingly.
 Mailing service also require the firewall being authorized to let DHuS hardware accessing external SMTP server.
 Following table describes the minimal firewall configuration: 
-#TABLE 2
+
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/table%202.jpg)      
+Table 2 Network ports configuration      
+
 This document describes Installation procedure of DHuS using a non-privileged user; application installed in this way cannot start services listening on ports numbers smaller than 1024. For that reason services are started, by DHuS application, on ports 8081 and 2121. 
 ## 2.3	Software requirements ##
 - Java
@@ -35,6 +38,10 @@ An SMTP mail server should be online available to the DHuS System.
 - Apache version 
 `httpd –v`   
 Version to be used: Apache version 2.2.15 with `mod_proxy` and `mod_ssl`.
+
+
+
+
 
 
 
