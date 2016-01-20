@@ -1,11 +1,10 @@
 # 3	INSTALLATION MANUAL #
 ## 3.1	System preparation ##
 DHuS server is an online web service. To ensure system security, basic recommendations must be followed:   
-
 1.	user should create a specific DHuS user account to manage low level DHuS installations (e.g. dhus);
-2.	user should never start the server as administrator; use the DHuS user instead.
-## 3.2	First time installation procedure (Linux operating systems)    ##
-To install the service:      
+2.	user should never start the server as administrator; use the DHuS user instead.   
+## 3.2 First time installation procedure (Linux operating systems)  
+To install the service:         
 1.	Create user dhus   
 2.	Create the installation folder
 `mkdir –p [installation-folder]`   
