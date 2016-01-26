@@ -12,3 +12,5 @@ At the time of publishing, this version of the software is the one which is in o
 ***
  
 Any interested users can download/build the code, although users must be informed that no specific SW maintenance is ensured for this public distribution. However in the future, updated DHuS system releases will be published including new functions and issues corrected and support for the future Sentinel products when qualified.
+
+[info](info)
