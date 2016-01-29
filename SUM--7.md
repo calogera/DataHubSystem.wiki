@@ -390,4 +390,3 @@ The above URI returns an XML file including the list of the nodes of every produ
 - `https:// <dhus_hostname>/dhus/search?q=*&rows=1&start=0`
 To display just the first 10 results of the previous query, the can be completed with &rows=10&start=0
 For further details please check [https://scihub.copernicus.eu/userguide/5APIsAndBatchScripting](https://scihub.copernicus.eu/userguide/5APIsAndBatchScripting "https://scihub.copernicus.eu/userguide/5APIsAndBatchScripting")     
-
