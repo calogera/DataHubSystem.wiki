@@ -131,7 +131,7 @@ The possible settings in the cron section are:
 Settings contained in this group are used to configure the way DHuS is sending email messages.   
 These configuration settings are used only at first launch of the system, when database is created from scratch and the values are used to populate it. In case settings need to be modified, use Management Panel inside the application. Modifying settings in these files, once database has been created, has no effect on the configuration.   
 `<mail>`: email configuration   
-`onUserCreate`: defines if system should send a message  when creating user
+`onUserCreate`: defines if system should send a message  when creating user     
 `onUserUpdate`: defines if system should send a message when updating user    
 `onUserDelete`: defines if system should send a message when deleting user    
 `<server>`: mail server configuration   
