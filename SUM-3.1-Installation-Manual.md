@@ -179,8 +179,8 @@ The search configuration is defined in this section.
 		`path`: solr path    
 		`core`: solr core name    
 		`schemaPath`: solr schema path. Shall be empty.    
-		`synonymPath`: path of solr synonyms file. Shall be empty.   
-####`<server>
+		`synonymPath`: path of solr synonyms file. Shall be empty.      
+#### <server>
 The DHuS services configurations are defined in this section. 
 `<server>`: server configuration (protocol://host:port default is http://localhost:8080)   
 	`nio`: defines if embedded tomcat shall use NIO or BIO protocol    
