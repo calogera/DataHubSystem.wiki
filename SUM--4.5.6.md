@@ -1,8 +1,8 @@
 ##4 DHuS services
  DHuS services are summarized in **fig. 1 ** 
-
-
-FIGURE   
+   
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig1.jpg)  
+Fig.1 Service Architecture
 
 # 5	PROFILE CONFIGURATIONS   
 Users are organized in groups. For each group, a list of services (administration, browse/search, upload…) is available. Users and groups are also allowed to access a specific set of data and collections.   
@@ -17,7 +17,9 @@ The kinds of users are listed here below:
 ## 5.2	List of privileges ##
 There is a list of privilege for every kind of user.    
 ### 5.2.1	USERS
-TABLE 3  
+TABLE 3 
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/table%203.jpg) 
+Table 3 - List of User privileges 
 
 ### 5.2.2	ADMINISTRATOR
 
@@ -51,32 +53,43 @@ add or remove products to/from a collection
 Once successfully installed the installation package, the DHuS server can be accessible online ([https://dhus.xxx.zz](https://dhus.xxx.zz "https://dhus.xxx.zz")) or on local URL [(https://localhost/]((https://localhost/ "(https://localhost/")).
 The Administrator functionalities are displayed differently depending on the GUI in use: AJS GUI (accessible at [https://dhus.xxx.zz/new](https://dhus.xxx.zz/new "https://dhus.xxx.zz/new")  ) or GWT GUI.
 To access the administrator panels in both cases, it is firstly necessary to login as root using the default settings. The button is displayed in the upper right side of the DHuS Home page in both of the GUIs.     
+ 
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%202%20gwt.jpg)  
+Fig. 2 GWT GUI login   
 
-FIGURE 3 E 4   
-![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig1.jpeg)
-
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig3ajs.jpg)  
+Fig. 3 AJS GUI login
+ 
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig4ajs.jpg)  
+ Fig. 4 AJS GUI DHuS Login panel (user view) 
 
 ## 6.2	DHuS Panels   
 The DHuS provides the Administrator a series of panels to fulfil every service. We report here how to access them using the two GUIs. Some panels are accessible just using one of the two GUIs (statistics, OData synchronizers), some others are accessible via both GUIs (user, collection, system, eviction).   
 GWT GUI: Once the administrator is logged in  the following panels are displayed   
-FIG 5   
+ 
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%205%20gwt.jpg)      
+
+Figure 5 Administration panels (GWT GUI)     
 
 Here below is reported the complete list of these panels and its eventual subsections:   
-1.	**Management Panel **  
-•	Users    
+1.	**Management Panel**    
+•   Users    
 •	Collections    
 •	Data Rights Access   
 •	System    
 •	Eviction   
-2.	**Statistics Panel  ** 
+2.	**Statistics Panel  **
 •	Users   
 •	Connection   
 •	Searches   
 •	Downloads   
 •	Uploads   
 •	Monitoring    
-**AJS GUI**: Once the administrator is logged in, the management panels are accessible clicking on the **“user icon”**  on the upper right side of the page   
-Here below is reported the complete list of these panels and its eventual subsections:    
+**AJS GUI**: Once the administrator is logged in, the management panels are accessible clicking on the **“user icon”**  on the upper right side of the page  
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%206%20ajs.jpg) 
+Fig. 6  AJS GUI administration panels
+
+ Here below is reported the complete list of these panels and its eventual subsections:    
 
 1.	Management   
 - Users    
@@ -90,8 +103,15 @@ Here below is reported the complete list of these panels and its eventual subsec
 Here follows a brief tutorial for using the management panels via both GUIs. The available functionalities are basically the same; they are just displayed using two different technologies. 
 #### User Management Panel
 The administrator management panel allows managing user. This means that the administrator can create, edit and delete any user.  
-FIGURE 7  E 8
 
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%207%20gwt.jpg)
+
+
+Fig. 7 DHuS User Management panel (GWT GUI)
+
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%208ajs.jpg)    
+Fig.8  DHuS User Management panel (AJS GUI)   
+ 
 DHuS implements a user management system that prevents uncontrolled accesses and manipulations from unauthorized users. DHuS proposes a user authentication and authorization strategy defined in its internal Database. Users are able to register or sign-in and the administrators are able to configure the user/group permissions from the Web user interface 
 
 Management of users consists:    
@@ -105,36 +125,47 @@ To register a new user, the Administrator shall
 - Perform the login
 - Select the Management Panel and then select the Users management  panel   
 - Click on the “Create” button in the lower part of the User management page (DHuS User Management panel ), there will be enabled the form here below   
+  
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%208ajs.jpg)
+Fig. 9 - User creation form (GWT GUI)
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%209%gwt.jpg)   
 
-FIGURE 9 E 10   
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2010ajs.jpg)   
+Fig. 10 - User creation form (AJS GUI)
 
 - Fill in the new user creation form (note that the fields marked with a an asterisk are mandatory to be fill) and click on the desired functions that the user shall be able to use
 - Click to the “save” button to complete
 - Then the email notification service will send an e-mail to the user with his profile information (login, first name, last name, available services...) including a generated password.
-- The administrator has the possibility to modify user’s authorizations and information.
+The administrator has the possibility **to modify user’s authorizations and information.**
 To modify whatever authorization or item of the user, the Administrator has to: 
-
-- Access the DHuS page
-- Perform the login
-- Select the Management Panel 
+- Access the DHuS page   
+- Perform the login   
+- Select the Management Panel    
 - Select the Users Management Panel
 - Select the name of the user in the users list on the left side of the user management panel,
 
 Now, if he wants to  
 1. lock the selected user, he has to:
 - Click on the “locked” checkbox under the Registration form in the right side of the panel
-
-figure lock
+**figure locked**   
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/locked.jpg)   
 - The administrator shall also indicate the reason of this locking process in the box on the right,
 Example:
 figure
 
-  •	Click to the “save” button to complete,
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fakemail.jpg)   
+  •	Click to the “save” button to complete,   
 •	Then the email notification service will send an e-mail to the user with his profile information (login, first name, last name, available services...) including locking notification and its relative reason, if it has been indicated.
 
 2)	delete the selected user, he has to:
 •	Click on the “Delete” button to delete (notice that clicking on “Cancel” button there will be just cancelled any changes made).
-figure 11  12
+
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2011.jpg)   
+Fig. 11 - Update and delete users (GWT GUI)   
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2012%20ajs.jpg)     
+
+Fig. 12 - Update and delete users (AJS GUI)
+
 
 •	Email notification service will send an e-mail to the deleted user with the communication of the deletion process. 
 
@@ -144,8 +175,9 @@ Products are gathered into collections. Management of collections consists:
 2.	add a sub collection or a collection parent   
 The Collection management panel also lists a set of products to be attached to the collection. Selection of collection is possible browsing left panel collection hierarchy. To access to the collection management panel, the Administration have to click on the “collections” link, sited in the upper left of the management panel.
 There will be opened the collection management panel here below which on the left contains the list of collections and on the right the list of archived products. 
-
-figure 13
+ 
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2013%20gwt.jpg)   
+Fig. 13 - DHuS Collection Management Panel (GWT GUI)   
 
 The administrator can manage the collection: he can create new collection/subcollection and delete an existing collection/subcollection,
 To do anyone of these actions, he as to:
@@ -163,30 +195,34 @@ Now, if he wants to
 - (optional) click on the tick box of the products to be added to the collection
 - Click on “save” button to register the new collection or click to “cancel” button to abort the ‘creation of collection’ procedure
 
-- figure 14 
-
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2014%20gwt.jpg) 
+Fig. 14 Create collection (GWT GUI)   
 
 2)	create new sub collection, he/she has to:
 - Click on the collection inside which creating the new sub collection
 - Click on “sub collection” button in the collection management panel     
-figure 15
 
-•	Insert the collection  information in the upper right of the panel (the name of collection is obligatory),
-•	Click on “save” button to register the new collection or click to “cancel” button to abort the ‘creation of collection’ procedure (notice that clicking on “delete” button it will be deleted the collection in which you wanted to create the sub collection)
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2015%20gwt.jpg)     
+Fig. 15 Create sub collection (GWT GUI)    
+•	Insert the collection  information in the upper right of the panel (the name of collection is obligatory),   
+•	Click on “save” button to register the new collection or click to “cancel” button to abort the ‘creation of collection’ procedure (notice that clicking on “delete” button it will be deleted the collection in which you wanted to create the sub collection)   
 
-3)	delete a collection/sub collection, he has to:
+3)	delete a collection/sub collection, he has to:   
 •	Click on the collection/sub collection to delete
-•	There will be opened the panel in Create sub collection,
-•	Click on “delete” button
+•	There will be opened the panel in Create sub collection,   
+•	Click on “delete” button   
 
 Note that the collection management page is provided of a searching box. It is useful to know if a product is collected somewhere.
-figure 16   
+
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2016%20gwt.jpg)     
+Fig. 16 Collections search bar (GWT GUI)  
 #### Data Rights Management Panel
 The objective of this panel is to attributes user access right to products and collections. The panel lists the users in a left side of the panel, and collection and product in a right side. When a user is selected, it is possible to select a set of products and collections.
 #### System Management Panel
 The system management is used to configure basic information in the system. 
-
-figure 17    
+   
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2017%20gwt.jpg)     
+Fig. 17 DHuS System Management Panel (GWT GUI)
 
 The Administrator from here can access the following sections:   
 1. Mail configuration: In this form it is possible to configure the SMTP server address, the username, password and e-mail account details to send communications to the users  
@@ -196,17 +232,19 @@ The Administrator from here can access the following sections:
 5. Restore database: in the dhus.xml file it is possible to configure DHuS so that it performs a periodical dump of the database. From this panel it is possible to restore the database dump.   
 To do so perform the following steps:   
 - Click on the drop-down menu in the `restore-database’ section, the list of available dump will be displayed trough a list of dates (date during which the dumps have been performed).   
-- figure 18    
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2018%20gwt.jpg)        
+Fig. 18 Restore database (GWT GUI)    
 - Select the desired date and then click on “restore”. DHuS will automatically stop and restart. Once DHuS will be up again, it will contain just the data inserted before the selected dump date.   
 #### Data Eviction    
 The Data Eviction Service is responsible of removing data for maintaining Data Store sizing constraints. Maximum occupied space for each archive depends of administrator configuration.  The administrator can handle the eviction of products through the Eviction panel here below
- 
-figure 19   
-The eviction rules are: 
-1.	First In First Out (FIFO); 
-2.	Least Frequently Used (LFU); 
-3.	Least Recently Used (LRU). 
-They can be chose through the drop-down menu named “Eviction strategy”.
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2019%20gwt.jpg)     
+Fig. 19 Eviction panel (GWT GUI)    
+      
+The eviction rules are:    
+1.	First In First Out (FIFO);    
+2.	Least Frequently Used (LFU);    
+3.	Least Recently Used (LRU).    
+They can be chose through the drop-down menu named “Eviction strategy”.   
 LFU and LRU are defined using a system of “hit points”, calculated with the number of searches and downloads for each product. 
 The service will log (in the panel on the lower side of the page) any evicted file in the Database and flag the product/entry by removing/updating its Data Store URL that is no longer relevant.
 In order to activate the eviction perform the following steps:
@@ -220,20 +258,26 @@ In order to activate the eviction perform the following steps:
 The OData synchronizers panel is available just in the AJS GUI. The DHuS provides end users an OData synchronizer service able to populate a DHuS instance with the data stored on the rolling archive of another DHuS instance. The DHuS which contains the data to be synchronized is called “back end” instance, while the ones which shall receive the data is called “front end” instance. 
 In case the rolling archive of the BE contains some products that are not present in the FE, once the synchronization is running, it will consist on mirroring the metadata of the products present in the BE instance that are not in the database of the FE instance. 
   
-**Precondition: **   
+**Precondition:**   
 The FE/BE instances should be configured as follows:
 -	BE: DHuS instance with no quota limitation and having a user with the ‘archive management’ function enabled
 -	FE: having the synchronization functionality enabled meaning that the dhus.xml of the FE shall contain the following setting:
       <executor enabled="true" batchModeEnabled="false" />
 -	BE and FE shall have the incoming folders in the same filesystem
 The OData Synchronizers panel allows the creation and update of synchronizers among two or more DHuS instances.
-To create a new Synchronizers, the Administrator shall 
+To **create a new Synchronizers**, the Administrator shall 
 •	Log in as Root in the front end DHuS instance and select the tab “user profile”
 •	Select the panel “OData synchronizers” 
-fig 20
-•	Click on “Create synchronizer”
-fig 21 22
 
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2020.jpg)        
+Fig. 20 OData Synchronizer access
+
+•	Click on “Create synchronizer”
+
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2021.jpg)    
+Fig.21  OData Synchronizer panel
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2022.jpg) 
+Fig.22 Create an OData Synchronizer   
 - Fill the records as follows:
 Label= Name of the synchronizer   
 - Service URL= https://[Back end DHuS address]/odata/v1   
@@ -247,8 +291,10 @@ Label= Name of the synchronizer
 To update a Synchronizer, the Administrator shall    
 - Log in as Root in the front end DHuS instance and select the tab “user profile”   
 - Select the panel “OData synchronizers”  and the click on the “pencil” next to the synchronizer to be updated   
-figure 23.   
 
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2023.jpg) 
+
+Fig. 23 Updating a synchronizer   
 - Edit the records to be updated
 - Click on the button with the “floppy disk” shape
 To delete a Synchronizer, the Administrator shall 
@@ -272,32 +318,40 @@ The User statistics panel provides a quantitative and graphical view of the acti
 - the kind of users (depending on the activities they carry on)
 - the results format (e.g. per day, per hour)
 
-figu 24
-
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2024.jpg)     
+Fig. 24 User statistics panel 
 ####	Connections
 The connection statistics panel provides a quantitative and graphical view of the connections handled by DHuS during a certain time span. It is possible to choose    
 - the time-span for which displaying the statistics   
 - the kind of connections (depending on the domain, the usage or the user)   
 - the results format (e.g. per day, per hour)  
-- fig 25 
+
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2025.jpg) 
+
+Fig. 25 - Connection statistics panel
+
 ####	Searches
 The searches statistics panel provides a quantitative and graphical view of the data requested by users during a certain time span. It is possible to choose    
 - the time-span for which displaying the statistics   
 - the kind of search (depending on the domain, the usage or the user)   
 - the results format (e.g. per day, per hour)   
-fig 26
 
+
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2026.jpg)    
+Fig. 26  Searches statistics panel   
 #### Downloads
 The download statistics panel provides a quantitative and graphical view of the data requested by users during a certain time span. It is possible to choose 
 -the time-span for which displaying the statistics   
 -the kind of download (depending on the domain, the usage or the user)   
 -the results format (e.g. per day, per hour)    
 
-   fig 27
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2027.jpg)     
+Fig 27 Download statistics panel
 ####	Monitoring
 The monitoring panel provides an overview of the status of the system from the Server to the database. Most importantly it is possible to have a view of the tasks which DHuS has in schedule (e.g. eviction, file scanners etc.). The Monitoring panel is dedicated to the monitoring of the service activity through operation statuses. This page is dynamic and, as such, displays fresh data collected from the DHuS Database. 
- fig 28
-
+ 
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2028.jpg)        
+Fig 28 Monitoring statistics panel  
 
 
 
