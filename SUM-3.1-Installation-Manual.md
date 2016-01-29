@@ -186,11 +186,11 @@ The DHuS services configurations are defined in this section.
 	`nio`: defines if embedded tomcat shall use NIO or BIO protocol    
 	`maxConnections`: defines maximum connections accepted and processed by embedded tomcat at any given time. If not set, system will use tomcat default value   
 	`maxThreads`: defines maximum request processing threads handled by embedded tomcat If not set, system will use tomcat default value   
-	`port`: port number used (suggested port is: 8081)
+	`port`: port number used (suggested port is: 8081)      
 	`host`: hostname (usually localhost)     
 	`protocol`: http (https is not supported)   
 	`<external>`: External url (protocol://host:port/path) is the url viewed by users Used in case of an apache proxy redirection for example Empty values mean that server values are those which are viewed by users
-	protocol: http or https (https suggested for ESA policies)
+	protocol: http or https (https suggested for ESA policies)      
 	`port`: port number used (suggested port is: 443)    
 	`host`: hostname (usually FQHN of service defined by proxy access)   
 	`path`: proxy redirection match (scihub is using /dhus)   
