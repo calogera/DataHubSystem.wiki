@@ -47,17 +47,13 @@ A "missions" section has been added, containing an array with the following stru
 
 where [filter_array] is an array of mission-specific filters with the following structure: 
 
-"indexname": <solr_metadata_index_name_identifying_filter> 
-"indexlabel": <label show for filter> 
-"regex": <regex_to_be_used_to_validate_the_filter_value_if_needed> 
+`"indexname"`: <solr_metadata_index_name_identifying_filter> 
+`"indexlabel"`: <label show for filter> 
+`"regex"`: <regex_to_be_used_to_validate_the_filter_value_if_needed> 
 [OPTIONAL] "indexvalues": <list_of_all_the_accepted_values> (if present it appears a combobox containing the list of all specified values, otherwise nothing appears. present 
-
-
 Here below an example of filters configuration specific for S1 and S2 missions. 
 In this way, no code change is needed to add a specific filter, when requested.    
-…     
-…      
-
+`  
 "missions": [
         {
             "name": "Mission: Sentinel-1",
