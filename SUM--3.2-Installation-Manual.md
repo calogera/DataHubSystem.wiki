@@ -53,8 +53,8 @@ where [filter_array] is an array of mission-specific filters with the following 
 [OPTIONAL] "indexvalues": <list_of_all_the_accepted_values> (if present it appears a combobox containing the list of all specified values, otherwise nothing appears. present 
 Here below an example of filters configuration specific for S1 and S2 missions. 
 In this way, no code change is needed to add a specific filter, when requested.    
-`  
-"missions": [
+
+`"missions": [
         {
             "name": "Mission: Sentinel-1",
             "indexname": "platformname",
@@ -65,7 +65,6 @@ In this way, no code change is needed to add a specific filter, when requested.
                     "indexlabel": "Product Type (SLC,GRD,OCN)",
                     "indexvalues": "SLC|GRD|OCN",
                     "regex": ".*"
-
                 },
                 {
                     "indexname": "polarisationmode",
@@ -99,7 +98,7 @@ In this way, no code change is needed to add a specific filter, when requested.
                 }
 		]
         }
-    ]
+    ]`
 Once you have changed a value in the file, you only need to refresh your browser to see the change immediately applied.**No need to restart the DHuS**.       
 
 
