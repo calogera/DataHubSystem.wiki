@@ -35,7 +35,8 @@ The files in charge of the GUI configuration management are located in:
 - `var/tomcat/webapps/new/config`    
 They are:    
 - appconfig.json (includes 1,2,3,4,5)   
-- styles.json (includes 6,7)    
+- styles.json (includes 6,7)  
+  
 *Advanced Search Configuration*   
 A special attention goes to the configuration of the advanced search mission specific fields.      
 The configuration file appconfig.json has been updated in order to manage mission specific filters.    
