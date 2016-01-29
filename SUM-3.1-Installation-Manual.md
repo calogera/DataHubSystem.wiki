@@ -16,9 +16,9 @@ To install the service:
 (the package will autoinstall).   
 Once executed, the system setting configuration file can be accessed and updated.   
 6.	Create the following directories for the local archive, the incoming products, the database dump:   
-Local archive -> [install-dir]/data-local   
-Dump ->[install-dir]/var/dump    
-Incoming ->[install-dir]/var/incoming   
+`Local archive -> [install-dir]/data-local`   
+`Dump ->[install-dir]/var/dump`    
+`Incoming ->[install-dir]/var/incoming`   
 Note that the incoming and the Local archive shall be two different folders (e.g. one cannot contain the other and vice versa) not necessarily under the DHuS installation folder. Moreover they shall be located in a partition of the machine where there is a certain amount of space (the data managed by DHuS will be located here)   
 ## 3.3	Upgrade to new release (Linux operating systems) ##
 Many aspects of DHuS first installation don’t need to be repeated when upgrading application to a new release.
@@ -38,18 +38,18 @@ Many aspects of DHuS first installation don’t need to be repeated when upgradi
 6.	then access the /etc directory and rename all the *.xml files as *.xml.orig launching the same command as before:
 cd /etc 
 rename .xml .xml.orig *.xml   
-7.	and check that all the .xml and .sh files are correctly renamed respectively as .xml.orig and .sh.orig.
+7.	and check that all the .xml and .sh files are correctly renamed respectively as .xml.orig and .sh.orig.     
 8.	Now copy the .sh and .xml, and synonyms_custom.txt    files from the previous version:   
 `cp –r /data/dhus-<old_version>/*.sh /data/dhus-<new_version>`    
 `cp –r /data/dhus-<old_version>/etc/*.xml /data/dhus-<new_version>/etc`   
-`cp –r /data/dhus-<old_version>/etc/synonyms_custom.txt /data/dhus-<new_version>/etc`   
-9.	If an older version of DHuS is running, stop it 
-./stop.sh   
+`cp –r /data/dhus-<old_version>/etc/synonyms_custom.txt /data/dhus-<new_version>/etc`        
+9.	If an older version of DHuS is running, stop it  
+./stop.sh            
 10.	Copy the Database and SolR folder from the previous version   
 `cp -rp /data/dhus-<previous.release>/var/database /data/dhus-<new_version>/var/`   
 `cp -rp /data/dhus-<previous.release>/var/solr /data/dhus-<new_version>/var/`   
-11.	Start the new DHuS version
-nohup /bin/bash start.sh &> /data/dhus-datahub/logs/logs.txt &
+11.	Start the new DHuS version    
+`nohup /bin/bash start.sh &> /data/dhus-datahub/logs/logs.txt &`
 
 ##3.4	Configure DHuS   
 DHuS configuration files are contained in the etc folder created after the lunch of the .shar installation package. In the following section we show how to configure each of these configuration files and the start and stop scripts.
