@@ -174,7 +174,7 @@ The search configuration is defined in this section.
 		`<geoname>`: Geoname geocoder configuration
 			username: username used to connect to Geoname
 	`<odata>`: Odata configuration   
-		maxRows: maximum rows returned by Odata Service
+		maxRows: maximum rows returned by Odata Service     
 	`<solr>`: Solr configuration   
 		`path`: solr path    
 		`core`: solr core name    
@@ -224,12 +224,12 @@ NOTE: Names like “/fullpath_varFolder/incoming-BE-S1” should not be used. Th
 			`maxPoolSize`: defines maximal number of active threads  
 			`queueCapacity`: defines queue capacity of each pool   
 		`<support>`: Definition of support name and mail.
-These values are used only at first launch of the system. They shall be modified in Management Panel if needed
-	`registrationMail`: used to send the administrative registration information. If this field is not set, DHuS is using support mail
-			`mail`: support mail address
-		`<tomcat>`: Definition of Tomcat path
-			`path`: relative to local home-dir/var (suggested database/dhus)    
-		`<executor>`: Background service that execute synchronizers    
+These values are used only at first launch of the system. They shall be modified in Management Panel if needed    
+	`registrationMail`: used to send the administrative registration information. If this field is not set, DHuS is using support mail    
+			`mail`: support mail address         
+		`<tomcat>`: Definition of Tomcat path        
+			`path`: relative to local home-dir/var (suggested database/dhus)      
+		`<executor>`: Background service that execute synchronizers       
 			`enabled`: It must be enabled in order to include the synchronization feature (“true” or “false”)   
 			`batchmode`: this allows the executor to run synchronizers until there is no more to synchronize (“true” or “false”).   
 
