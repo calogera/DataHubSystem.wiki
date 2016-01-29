@@ -149,12 +149,12 @@ The configuration is divided in **inbound** and **outbound** sections and each s
 Several settings can regulate different restrictions to available network resources; for example users quotas is defined with:    
 `<maxConcurrent>`: is defining the maximum number of simultaneous accepted transfers. The value is expressed by a number starting from 0, so a value equal to1 is meaning that the maximum number of simultaneous downloads are 2.
 ####`<products>`
-Settings contained in this group regulate how products are ingested into DHuS. 
+Settings contained in this group regulate how products are ingested into DHuS.        
 `<products>`: products configuration   
 	`publicData`: defines if system is launched in public mode or not, default is true   
 `<download >`: download configuration   
 		`checksumAlgorithms`: coma-separated list of algorithms used to calculate checksum    
-		`compressionLevel`: compression level defines how rigorously the compressor looks to find the longest string possible. As a general rule of thumb: compressing at the maximum level (9) requires around twice as much processor time as compressing at the minimum level (1) - For typical input, compressing at the maximum as opposed to the minimum level adds around 5% to the compression ratio. 0 value means no compression
+		`compressionLevel`: compression level defines how rigorously the compressor looks to find the longest string possible. As a general rule of thumb: compressing at the maximum level (9) requires around twice as much processor time as compressing at the minimum level (1) - For typical input, compressing at the maximum as opposed to the minimum   level adds around 5% to the compression ratio. 0 value means no compression    
 	`<quicklook>`: quicklook calculation parameters 
 		height: height of generated quicklooks 
 		width: width of generated quicklooks 
