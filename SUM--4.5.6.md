@@ -1,5 +1,5 @@
 ##4 DHuS services
- DHuS services are summarized in **fig. 1 ** 
+ DHuS services are summarized in figure 1. 
    
 ![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig1.jpg)  
 Fig.1 Service Architecture
@@ -17,8 +17,8 @@ The kinds of users are listed here below:
 ## 5.2	List of privileges ##
 There is a list of privilege for every kind of user.    
 ### 5.2.1	USERS
-TABLE 3 
-![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/table%203.jpg) 
+
+![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/table%203.jpg)     
 Table 3 - List of User privileges 
 
 ### 5.2.2	ADMINISTRATOR
@@ -235,7 +235,7 @@ To do so perform the following steps:
 ![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2018%20gwt.jpg)        
 Fig. 18 Restore database (GWT GUI)    
 - Select the desired date and then click on “restore”. DHuS will automatically stop and restart. Once DHuS will be up again, it will contain just the data inserted before the selected dump date.   
-#### Data Eviction    
+###  Data Eviction    
 The Data Eviction Service is responsible of removing data for maintaining Data Store sizing constraints. Maximum occupied space for each archive depends of administrator configuration.  The administrator can handle the eviction of products through the Eviction panel here below
 ![](https://raw.githubusercontent.com/wiki/calogera/DataHubSystem/imagessum/fig%2019%20gwt.jpg)     
 Fig. 19 Eviction panel (GWT GUI)    
