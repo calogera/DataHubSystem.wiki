@@ -54,25 +54,31 @@ where [filter_array] is an array of mission-specific filters with the following 
 Here below an example of filters configuration specific for S1 and S2 missions. 
 In this way, no code change is needed to add a specific filter, when requested.    
 
-`"missions": [
+    "missions":
+    
+      [
+
         {
+
             "name": "Mission: Sentinel-1",
             "indexname": "platformname",
             "indexvalue": "Sentinel-1",            
             "filters": [
                 {
+
                     "indexname": "producttype",
                     "indexlabel": "Product Type (SLC,GRD,OCN)",
                     "indexvalues": "SLC|GRD|OCN",
                     "regex": ".*"
                 },
+
                 {
                     "indexname": "polarisationmode",
                     "indexlabel": "Polarisation (e.g.HH,VV,HV,VH,...)",
 		    	"indexvalues": "HH|VV|HV|VH|HH+HV|VV+VH",
                     "regex": ".*"
-
                 },
+
                 {
                     "indexname": "sensoroperationalmode",
                     "indexlabel": "Sensor Mode (SM,IW,EW,WV)",
@@ -98,7 +104,7 @@ In this way, no code change is needed to add a specific filter, when requested.
                 }
 		]
         }
-    ]`
+    ]
 Once you have changed a value in the file, you only need to refresh your browser to see the change immediately applied.**No need to restart the DHuS**.       
 
 
