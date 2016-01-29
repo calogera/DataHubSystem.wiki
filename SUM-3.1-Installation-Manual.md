@@ -200,18 +200,18 @@ The DHuS services configurations are defined in this section.
 ####`<system>`
 The system configuration is defined in this section.
 <system>: system configuration   
-	`<administrator>`: Definition of principal    administrator user. If User exists, DHuS will give him all rights at launch, but will not his password. This shall be done in Management panel of GUI. If User does not exist, DHuS will create it with defined password.
-		`name`: use “root”
-		`password`: password will have to be changed at first login, after changing it, this setting is useless
-	`<archive>`: Definition of local archive path   
-		`path`: data-local path (use /data-archive/data-local)   
-		`<eviction>`: Eviction configuration   
+	`<administrator>`: Definition of principal    administrator user. If User exists, DHuS will give him all rights at launch, but will not his password. This shall be done in Management panel of GUI. If User does not exist, DHuS will create it with defined password.     
+		`name`: use “root”       
+		`password`: password will have to be changed at first login, after changing it, this setting is useless    
+	`<archive>`: Definition of local archive path       
+		`path`: data-local path (use /data-archive/data-local)      
+		`<eviction>`: Eviction configuration       
 			`maxDiskUsage`: the maximum disk usage that can be allowed for evictable products   
 			`maxEvictedProducts`: the maximum evicted products when running an eviction   
 			`keepPeriod`: the minimal time in days
 		`<incoming>`: Definition of incoming folder path
 			path: `var/incoming path` (suggested `/data-archive/var/incoming`)  
-N*OTE: Names like “/fullpath_varFolder/incoming-BE-S1” should not be used. The minus sign “-” after “incoming” causes problems. A correct naming convention is for example: “/fullpath_varFolder/incoming_BE-S1”.*   
+NOTE: Names like “/fullpath_varFolder/incoming-BE-S1” should not be used. The minus sign “-” after “incoming” causes problems. A correct naming convention is for example: “/fullpath_varFolder/incoming_BE-S1”.*   
 			`maxFileNo`: maximum subfolders of each stage of the tree   
 		`<database>`: Definition of database   
 			`path`: relative to local `home-dir/var `(suggested `database/dhus`)   
