@@ -1,16 +1,20 @@
 ## Welcome to the DataHubSystem- wiki!
-The Data Hub is a Java web based system designed to manage the on-line dissemination of Earth Observation Satellites data. 
-***
- 
-Data Hub System V 0.4.3.5-2 published here is developed by a Serco (http://serco.com/) and Gael Systems (http://www.gael.fr/) consortium under a contract with the European Space Agency (http://www.esa.int) in the frame of the Copernicus Programme. The SW code is made available according to the GNU Affero General Public License.
-***
+The Data Hub is a Java web based system designed to manage the on-line dissemination of Earth Observation Satellites data.
 
-This Data Hub System version supports the dissemination of the Sentinel-1 Mission products. Detailed information on Sentinel-1 products and Data Access mechanisms is available at https://sentinel.esa.int/. Sentinel-1 products can be freely downloaded at https://scihub.copernicus.eu/.
-***
+Data Hub System V.0.9.0-1 published here is developed by a [Serco](http://serco.com/) and [Gael Systems](http://www.gael.fr) consortium under a contract with the [European Space Agency](http://www.esa.int) in the frame of the Copernicus Programme. The SW code is made available according to the GNU Affero General Public License.
+</p>
+<p align="justify">
 
-At the time of publishing, this version of the software is the one which is in operations for the dissemination of Sentinel-1A data at  https://scihub.copernicus.eu/ . 
-***
- 
-Any interested users can download/build the code, although users must be informed that no specific SW maintenance is ensured for this public distribution. However in the future, updated DHuS system releases will be published including new functions and issues corrected and support for the future Sentinel products when qualified.
+This Data Hub System version supports the dissemination of the ESA Copernicus Sentinels data access. 
+It provides a basic web Graphical User Interface (GUI) to allow interactive data discovery and download, and a powerful Application Programming Interface (API) that allows users to access the data via their own computer programs, scripts or client applications.
+Detailed information on Sentinels products and Data Access mechanisms is available at [https://scihub.copernicus.eu]    (https://scihub.copernicus.eu)
+  
+Sentinels products can be freely downloaded at [https://scihub.copernicus.eu] (https://scihub.copernicus.eu).      
 
+
+The software version being published is the one in operations for the dissemination of Sentinel-1A and Sentinel 2A data at [https://scihub.copernicus.eu] (https://scihub.copernicus.eu)
+
+Any interested users can download and and build the code, although they must be informed that no specific SW maintenance is ensured for this public distribution. However, in the future, updated DHuS system releases will be published including new functions, correcting issues and supporting   the future Sentinel products, when qualified.      
+
+Please have a look at our wiki on the right panel!   
 [info](info)
