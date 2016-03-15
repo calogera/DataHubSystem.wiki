@@ -17,4 +17,3 @@ The software version being published is the one in operations for the disseminat
 Any interested users can download and and build the code, although they must be informed that no specific SW maintenance is ensured for this public distribution. However, in the future, updated DHuS system releases will be published including new functions, correcting issues and supporting   the future Sentinel products, when qualified.      
 
 Please have a look at our wiki on the right panel!   
-[info](info)
