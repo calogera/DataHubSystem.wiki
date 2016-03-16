@@ -8,8 +8,8 @@
 (the package will autoinstall).Once executed, the system setting configuration file can be accessed and updated.   
 6. Once the autoinstall procedure is complete, create the following directories for the local archive, the incoming products, the database etc..:   
 7. ` mkdir  -p data-local`    
-8.	`mkdir  -p incoming`     
-9.	`mkdir – p var`       
+8. `mkdir  -p incoming`     
+9. `mkdir – p var`       
 Note that the incoming and the Local archive shall be two different folders (e.g. one cannot contain the other and vice versa) not necessarily under the DHuS installation folder. Moreover they shall be located in a partition of the machine where there is a certain amount of space , especially for the incoming folder (the data managed by DHuS will be located here).       
 **Software Configuration Manual**   
 Once the autoinstall procedure is complete the installation folder will include:    
@@ -50,7 +50,7 @@ Once you make sure that all the parameters are set correctly, allow start.sh scr
 `chmod ug+x start.sh`
 Installation
 Start the new DHuS version:        
-nohup /bin/bash start.sh &> logs.txt &     
+`nohup /bin/bash start.sh &> logs.txt &`     
 Lunch web browser:          
 `http://localhost:8589`    
 and… DHuS  Starts!!!!!!     
