@@ -10,7 +10,7 @@
 7. ` mkdir  -p data-local`    
 8.	`mkdir  -p incoming`     
 9.	`mkdir – p var`       
-Note that the incoming and the Local archive shall be two different folders (e.g. one cannot contain the other and vice versa) not necessarily under the DHuS installation folder. Moreover they shall be located in a partition of the machine where there is a certain amount of space , especially for the incoming folder (the data managed by DHuS will be located here). 
+Note that the incoming and the Local archive shall be two different folders (e.g. one cannot contain the other and vice versa) not necessarily under the DHuS installation folder. Moreover they shall be located in a partition of the machine where there is a certain amount of space , especially for the incoming folder (the data managed by DHuS will be located here).       
 **Software Configuration Manual**   
 Once the autoinstall procedure is complete the installation folder will include:    
 -Start.sh     
