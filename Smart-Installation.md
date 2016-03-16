@@ -1,7 +1,7 @@
 **Installation and setup**    
 1. Create a user named ‘dhus’. Every step in the installation procedure, if not explicitly mentioned, shall be performed as dhus user.   
 2. Create the installation folder mkdir –p [installation-folder]      `mkdir –p 0.9.0-2 `  
-3. Download the DHuS shar package (see How to Build Section)  and save it into the installation folder    
+3. Download the DHuS shar package (see [See How to Build Section](https://github.com/calogera/DataHubSystem/wiki/5.-How-to-build))  and save it into the installation folder    
 4. Change the permissions on the file.
 `chmod +x dhus-XX.XX.XX.shar`      
 5.	Launch      	 `./dhus-0.9.0-2.shar`      
