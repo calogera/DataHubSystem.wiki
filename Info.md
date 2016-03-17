@@ -1,7 +1,7 @@
 The Sentinels Scientific Data Hub is a web based system designed to provide EO data users with distributed mirror archives and bulk dissemination capabilities for the Sentinels products.
 
 
-Data Hub System developed by a  <a href ="http://serco.com/"> Serco </a> and , <a href="http://www.gael.fr/">GAEL Systems</a>  consortium under a contract with the <a href="http://www.esa.int">European Space Agency</a>  in the frame of the Copernicus Programme (reference contract ref. 4000116830/16/I-BG).
+Data Hub System developed by a  <a href ="http://serco.com/"> Serco </a> and , <a href="http://www.gael.fr/">GAEL Systems</a>  consortium under a contract with the <a href="http://www.esa.int">European Space Agency</a>  in the frame of the Copernicus Programme.
 
 <img width="204" alt="sercogael" src="https://cloud.githubusercontent.com/assets/8959132/13287659/79030d60-db08-11e5-8b86-c6370f25b729.png">
 
