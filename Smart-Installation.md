@@ -1,10 +1,10 @@
 **Installation and setup**    
 1. Create a user named ‘dhus’. Every step in the installation procedure, if not explicitly mentioned, shall be performed as dhus user.   
-2. Create the installation folder mkdir –p [installation-folder]      `mkdir –p 0.9.0-2 `  
+2. Create the installation folder mkdir –p [installation-folder]      `mkdir –p 0.12.5-6-osf `  
 3. Download the DHuS shar package (see [See How to Build Section](https://github.com/calogera/DataHubSystem/wiki/5.-How-to-build))  and save it into the installation folder    
 4. Change the permissions on the file.
 `chmod +x dhus-XX.XX.XX.shar`      
-5.	Launch      	 `./dhus-0.9.0-2.shar`      
+5.	Launch      	 `./dhus-0.12.5-6-osf.shar`      
 (the package will autoinstall).Once executed, the system setting configuration file can be accessed and updated.   
 6. Once the autoinstall procedure is complete, create the following directories for the local archive, the incoming products, the database etc..:   
 7. ` mkdir  -p data-local`    
@@ -30,9 +30,9 @@ DHuS configuration files are contained in the *etc* folder created after the lau
 
 **Dhus.xml**         
 1.Set the var Folder path       
-`<!ENTITY varFolder "/home/dhus/dhus-0.9.0-2/var/"> `    
+`<!ENTITY varFolder "/home/dhus/dhus-0.12.5-6-osf/var/"> `    
 2.Set the incoming Folder path:
-`<incoming path="/home/dhus/dhus-0.9.0-2/incoming" maxFileNo="10" />`    
+`<incoming path="/home/dhus/dhus-0.12.5-6-osf/incoming" maxFileNo="10" />`    
 3.Save the file	         
 **Server. Xml**       
 The server.xml file contains the Apache Tomcat configuration settings. 
